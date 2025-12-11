@@ -1,0 +1,82 @@
+<div class="header">
+  <div>Swiss Post – Optimizer Config</div>
+  <div>INT environment</div>
+</div>
+<div class="container">
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div
+      *ngFor="let item of sidebarItems"
+      class="sidebar-item"
+      [class.active]="item === activeItem"
+      (click)="selectSidebarItem(item)">
+      {{ formatItemName(item) }}
+    </div>
+  </div>
+  <!-- CONTENT -->
+  <div class="content" *ngIf="activeItem">
+    <h2>{{ formatItemName(activeItem) }}</h2>
+    <div>Default {{ formatItemName(activeItem) }}</div>
+    <div class="slider-row">
+      <input
+        type="range"
+        min="0"
+        max="1"
+        step="0.01"
+        [value]="defaultValue || 0"
+        (input)="onDefaultValueChange($event)"
+      />
+      <span>{{ (defaultValue || 0) | number:'1.2-2' }}</span>
+    </div>
+    <h3>Overrides</h3>
+    <button class="primary" (click)="openDialog()">+ Add override</button>
+    <table>
+      <tr>
+        <th>Office</th>
+        <th>Vendor</th>
+        <th>Value</th>
+        <th>Actions</th>
+      </tr>
+      <tr *ngFor="let override of getCurrentOverrides(); let i = index">
+        <td>{{ override.validity?.office || '-' }}</td>
+        <td>{{ override.validity?.vendor || 'All' }}</td>
+        <td>{{ override.value | number:'1.2-2' }}</td>
+        <td class="actions">
+          <button (click)="editOverride(i)">Edit</button>
+          <button (click)="deleteOverride(i)">Delete</button>
+        </td>
+      </tr>
+    </table>
+    <div style="margin-top: 30px;">
+      <button class="primary" (click)="exportConfig()">Export JSON</button>
+    </div>
+    <div id="validationError" class="error"></div>
+  </div>
+</div>
+<!-- DIALOG -->
+<div id="dialog-bg" [style.display]="showDialog ? 'flex' : 'none'">
+  <div id="dialog">
+    <h3>{{ dialogTitle }}</h3>
+    <input
+      type="text"
+      placeholder="Office (6 digits)"
+      [(ngModel)]="officeField"
+    />
+    <select [(ngModel)]="vendorField">
+      <option value="">All</option>
+      <option value="GREENPLAN">GREENPLAN</option>
+      <option value="PTV">PTV</option>
+      <option value="HERE">HERE</option>
+    </select>
+    <input
+      type="number"
+      step="0.01"
+      placeholder="Value"
+      [(ngModel)]="speedField"
+    />
+    <div class="error" *ngIf="dialogError">{{ dialogError }}</div>
+    <button (click)="saveDialog()" class="primary">Save</button>
+    <button (click)="closeDialog()">Cancel</button>
+  </div>
+</div>
+<router-outlet></router-outlet>

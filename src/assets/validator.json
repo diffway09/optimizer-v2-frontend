@@ -1,0 +1,348 @@
+{
+  "type": "object",
+  "properties": {
+    "costDroppingOrder": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costExtendedTimeWindow": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costOriginalTimeWindow": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costPreferredTimeWindow": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costPerHour": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costPerKm": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costPerStop": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costPerVehicleInternalCarrier": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costPerVehicleExternalCarrier": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costTerritoryExperienceViolationTlsInternalCarrier": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costTerritoryExperienceViolationOtherInternalCarrier": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costTerritoryExperienceViolationTlsExternalCarrier": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costTerritoryExperienceViolationOtherExternalCarrier": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "deliveryOfficeItemUnloadingDurationSeconds": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "hasTourStartShiftDelta": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/BoolParam"
+      }
+    },
+    "maxTourStartShiftDeltaSeconds": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "planAllCarriers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/BoolParam"
+      }
+    },
+    "planningTimeSeconds": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "reloading": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/BoolParam"
+      }
+    },
+    "reloadingDurationSeconds": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "softTimeWindowExtensionSeconds": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "speedFactor": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "timeWindowBufferSeconds": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "nonMigrosDeliveryOrderPickupTimeFrom": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/StringParam"
+      }
+    },
+    "overtimeThresholdSeconds": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costOvertime": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "overdistanceThresholdMeters": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costOverdistance": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "tieThresholdMinimizeCost": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "toleranceOverlap": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "improvementThresholdOverlap": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costPerWaitingTime": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "waitingTimeLimit": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costWaitingTimeFixed": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costWaitingTimeStep": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "waitingTimeStepSize": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "softShiftTimeExtensionSeconds": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    },
+    "costShiftTimeExtension": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/NumberParam"
+      }
+    }
+  },
+  "required": [
+    "costDroppingOrder",
+    "costPreferredTimeWindow",
+    "costExtendedTimeWindow",
+    "costOriginalTimeWindow",
+    "costPerHour",
+    "costPerKm",
+    "costPerStop",
+    "costPerVehicleInternalCarrier",
+    "costPerVehicleExternalCarrier",
+    "costTerritoryExperienceViolationTlsInternalCarrier",
+    "costTerritoryExperienceViolationOtherInternalCarrier",
+    "costTerritoryExperienceViolationTlsExternalCarrier",
+    "costTerritoryExperienceViolationOtherExternalCarrier",
+    "deliveryOfficeItemUnloadingDurationSeconds",
+    "hasTourStartShiftDelta",
+    "maxTourStartShiftDeltaSeconds",
+    "planAllCarriers",
+    "planningTimeSeconds",
+    "reloading",
+    "reloadingDurationSeconds",
+    "softTimeWindowExtensionSeconds",
+    "speedFactor",
+    "timeWindowBufferSeconds",
+    "nonMigrosDeliveryOrderPickupTimeFrom",
+    "overtimeThresholdSeconds",
+    "costOvertime",
+    "overdistanceThresholdMeters",
+    "costOverdistance",
+    "tieThresholdMinimizeCost",
+    "toleranceOverlap",
+    "improvementThresholdOverlap",
+    "costPerWaitingTime",
+    "waitingTimeLimit",
+    "costWaitingTimeFixed",
+    "costWaitingTimeStep",
+    "waitingTimeStepSize",
+    "softShiftTimeExtensionSeconds",
+    "costShiftTimeExtension"
+  ],
+  "additionalProperties": false,
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "definitions": {
+    "NumberParam": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "number"
+        },
+        "validity": {
+          "$ref": "#/definitions/ParamValidity"
+        }
+      },
+      "required": [
+        "value"
+      ],
+      "additionalProperties": false,
+      "$id": "#NumberParam"
+    },
+    "ParamValidity": {
+      "type": "object",
+      "properties": {
+        "vendor": {
+          "$ref": "#/definitions/Vendor"
+        },
+        "office": {
+          "type": "string",
+          "pattern": "^[0-9]{6}$"
+        }
+      },
+      "additionalProperties": false,
+      "$id": "#ParamValidity"
+    },
+    "Vendor": {
+      "type": "string",
+      "enum": [
+        "GREENPLAN",
+        "PTV",
+        "HERE"
+      ],
+      "$id": "#Vendor"
+    },
+    "BoolParam": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "boolean"
+        },
+        "validity": {
+          "$ref": "#/definitions/ParamValidity"
+        }
+      },
+      "required": [
+        "value"
+      ],
+      "additionalProperties": false,
+      "$id": "#BoolParam"
+    },
+    "StringParam": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "string"
+        },
+        "validity": {
+          "$ref": "#/definitions/ParamValidity"
+        }
+      },
+      "required": [
+        "value"
+      ],
+      "additionalProperties": false,
+      "$id": "#StringParam"
+    }
+  }
+}

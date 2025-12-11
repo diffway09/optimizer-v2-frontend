@@ -1,0 +1,1297 @@
+{
+  "costDroppingOrder": [
+    {
+      "value": 100000
+    }
+  ],
+  "costExtendedTimeWindow": [
+    {
+      "value": 1000,
+      "validity": {
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 1500,
+      "validity": {
+        "vendor": "PTV"
+      }
+    },
+    {
+      "value": 1500,
+      "validity": {
+        "office": "119670",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 1500,
+      "validity": {
+        "office": "201370",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 1500,
+      "validity": {
+        "office": "640370",
+        "vendor": "GREENPLAN"
+      }
+    }
+  ],
+  "costOriginalTimeWindow": [
+    {
+      "value": 1,
+      "validity": {
+        "vendor": "PTV"
+      }
+    },
+    {
+      "value": 1,
+      "validity": {
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 10,
+      "validity": {
+        "office": "201370",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 20,
+      "validity": {
+        "office": "601070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 10,
+      "validity": {
+        "office": "604370",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 10,
+      "validity": {
+        "office": "818300",
+        "vendor": "GREENPLAN"
+      }
+    }
+  ],
+  "costPreferredTimeWindow": [
+    {
+      "value": 0
+    }
+  ],
+  "costPerHour": [
+    {
+      "value": 56,
+      "validity": {
+        "vendor": "PTV"
+      }
+    },
+    {
+      "value": 56,
+      "validity": {
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 1800,
+      "validity": {
+        "vendor": "HERE"
+      }
+    }
+  ],
+  "costPerKm": [
+    {
+      "value": 3.5,
+      "validity": {
+        "vendor": "PTV"
+      }
+    },
+    {
+      "value": 2,
+      "validity": {
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "vendor": "HERE"
+      }
+    }
+  ],
+  "costPerStop": [
+    {
+      "value": 20,
+      "validity": {
+        "vendor": "PTV"
+      }
+    },
+    {
+      "value": 20,
+      "validity": {
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 50,
+      "validity": {
+        "office": "340070"
+      }
+    },
+    {
+      "value": 50,
+      "validity": {
+        "office": "602370"
+      }
+    },
+    {
+      "value": 50,
+      "validity": {
+        "office": "413370"
+      }
+    },
+    {
+      "value": 80,
+      "validity": {
+        "office": "822270",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 80,
+      "validity": {
+        "office": "400070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 80,
+      "validity": {
+        "office": "553370",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "634670",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 80,
+      "validity": {
+        "office": "852070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "601070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "364570",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "613070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 50,
+      "validity": {
+        "office": "550670",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "900070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "441070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 300,
+      "validity": {
+        "office": "944270",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 50,
+      "validity": {
+        "office": "462070",
+        "vendor": "GREENPLAN"
+      }
+    }
+  ],
+  "costPerVehicleInternalCarrier": [
+    {
+      "value": 1000
+    },
+    {
+      "value": 500,
+      "validity": {
+        "office": "131070"
+      }
+    },
+    {
+      "value": 500,
+      "validity": {
+        "office": "201370"
+      }
+    },
+    {
+      "value": 500,
+      "validity": {
+        "office": "251000"
+      }
+    }
+  ],
+  "costPerVehicleExternalCarrier": [
+    {
+      "value": 500
+    },
+    {
+      "value": 0,
+      "validity": {
+        "office": "307170"
+      }
+    },
+    {
+      "value": 0,
+      "validity": {
+        "office": "462070"
+      }
+    },
+    {
+      "value": 0,
+      "validity": {
+        "office": "634670"
+      }
+    },
+    {
+      "value": 50,
+      "validity": {
+        "office": "196070"
+      }
+    },
+    {
+      "value": 1000,
+      "validity": {
+        "office": "131070"
+      }
+    },
+    {
+      "value": 1000,
+      "validity": {
+        "office": "251000"
+      }
+    },
+    {
+      "value": 50,
+      "validity": {
+        "office": "153270"
+      }
+    },
+    {
+      "value": 1000,
+      "validity": {
+        "office": "201370"
+      }
+    },
+    {
+      "value": 0,
+      "validity": {
+        "office": "176270"
+      }
+    }
+  ],
+  "costTerritoryExperienceViolationTlsInternalCarrier": [
+    {
+      "value": 60
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "364570"
+      }
+    },
+    {
+      "value": 80,
+      "validity": {
+        "office": "720070"
+      }
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "601070"
+      }
+    },
+    {
+      "value": 300,
+      "validity": {
+        "office": "837070"
+      }
+    },
+    {
+      "value": 80,
+      "validity": {
+        "office": "413370"
+      }
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "340070"
+      }
+    },
+    {
+      "value": 80,
+      "validity": {
+        "office": "640370"
+      }
+    },
+    {
+      "value": 150,
+      "validity": {
+        "office": "550670"
+      }
+    },
+    {
+      "value": 150,
+      "validity": {
+        "office": "503370"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "900070"
+      }
+    },
+    {
+      "value": 150,
+      "validity": {
+        "office": "400070"
+      }
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "852070"
+      }
+    },
+    {
+      "value": 80,
+      "validity": {
+        "office": "441070"
+      }
+    },
+    {
+      "value": 150,
+      "validity": {
+        "office": "307170"
+      }
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "822270"
+      }
+    }
+  ],
+  "costTerritoryExperienceViolationOtherInternalCarrier": [
+    {
+      "value": 30
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "852070"
+      }
+    },
+    {
+      "value": 50,
+      "validity": {
+        "office": "882070"
+      }
+    },
+    {
+      "value": 50,
+      "validity": {
+        "office": "837070"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "900070"
+      }
+    }
+  ],
+  "costTerritoryExperienceViolationTlsExternalCarrier": [
+    {
+      "value": 160
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "364570"
+      }
+    },
+    {
+      "value": 300,
+      "validity": {
+        "office": "720070"
+      }
+    },
+    {
+      "value": 300,
+      "validity": {
+        "office": "640370"
+      }
+    },
+    {
+      "value": 1000,
+      "validity": {
+        "office": "131070"
+      }
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "818300"
+      }
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "832500"
+      }
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "805070"
+      }
+    },
+    {
+      "value": 400,
+      "validity": {
+        "office": "340070"
+      }
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "413370"
+      }
+    },
+    {
+      "value": 300,
+      "validity": {
+        "office": "550670"
+      }
+    },
+    {
+      "value": 300,
+      "validity": {
+        "office": "503370"
+      }
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "900070"
+      }
+    },
+    {
+      "value": 300,
+      "validity": {
+        "office": "400070"
+      }
+    },
+    {
+      "value": 300,
+      "validity": {
+        "office": "852070"
+      }
+    },
+    {
+      "value": 400,
+      "validity": {
+        "office": "307170"
+      }
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "822270"
+      }
+    },
+    {
+      "value": 300,
+      "validity": {
+        "office": "827470"
+      }
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "837070"
+      }
+    }
+  ],
+  "costTerritoryExperienceViolationOtherExternalCarrier": [
+    {
+      "value": 80
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "720070"
+      }
+    },
+    {
+      "value": 1000,
+      "validity": {
+        "office": "131070"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "818300"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "832500"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "805070"
+      }
+    },
+    {
+      "value": 300,
+      "validity": {
+        "office": "890270"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "413370"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "340070"
+      }
+    },
+    {
+      "value": 100,
+      "validity": {
+        "office": "822270"
+      }
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "900070"
+      }
+    },
+    {
+      "value": 200,
+      "validity": {
+        "office": "827470"
+      }
+    }
+  ],
+  "deliveryOfficeItemUnloadingDurationSeconds": [
+    {
+      "value": 10
+    },
+    {
+      "value": 12,
+      "validity": {
+        "office": "462070"
+      }
+    },
+    {
+      "value": 12.5,
+      "validity": {
+        "office": "413370"
+      }
+    },
+    {
+      "value": 5,
+      "validity": {
+        "office": "944270"
+      }
+    },
+    {
+      "value": 5,
+      "validity": {
+        "office": "822270"
+      }
+    },
+    {
+      "value": 12.5,
+      "validity": {
+        "office": "601070"
+      }
+    },
+    {
+      "value": 5,
+      "validity": {
+        "office": "900070"
+      }
+    },
+    {
+      "value": 7,
+      "validity": {
+        "office": "837070"
+      }
+    },
+    {
+      "value": 5,
+      "validity": {
+        "office": "201370"
+      }
+    },
+    {
+      "value": 6,
+      "validity": {
+        "office": "119670"
+      }
+    },
+    {
+      "value": 6,
+      "validity": {
+        "office": "280070"
+      }
+    },
+    {
+      "value": 13.5,
+      "validity": {
+        "office": "550670"
+      }
+    },
+    {
+      "value": 7.5,
+      "validity": {
+        "office": "400070"
+      }
+    },
+    {
+      "value": 5,
+      "validity": {
+        "office": "153270"
+      }
+    },
+    {
+      "value": 15,
+      "validity": {
+        "office": "364570"
+      }
+    }
+  ],
+  "hasTourStartShiftDelta": [
+    {
+      "value": true
+    }
+  ],
+  "maxTourStartShiftDeltaSeconds": [
+    {
+      "value": 900
+    }
+  ],
+  "planAllCarriers": [
+    {
+      "value": false
+    },
+    {
+      "value": true,
+      "validity": {
+        "office": "818300"
+      }
+    },
+    {
+      "value": true,
+      "validity": {
+        "office": "413370"
+      }
+    },
+    {
+      "value": true,
+      "validity": {
+        "office": "882070"
+      }
+    },
+    {
+      "value": true,
+      "validity": {
+        "office": "120070"
+      }
+    },
+    {
+      "value": true,
+      "validity": {
+        "office": "832500"
+      }
+    },
+    {
+      "value": true,
+      "validity": {
+        "office": "890270"
+      }
+    },
+    {
+      "value": true,
+      "validity": {
+        "office": "834300"
+      }
+    },
+    {
+      "value": true,
+      "validity": {
+        "office": "601070"
+      }
+    },
+    {
+      "value": true,
+      "validity": {
+        "office": "805070"
+      }
+    },
+    {
+      "value": true,
+      "validity": {
+        "office": "613070"
+      }
+    },
+    {
+      "value": true,
+      "validity": {
+        "office": "604370"
+      }
+    },
+    {
+      "value": true,
+      "validity": {
+        "office": "822270"
+      }
+    }
+  ],
+  "planningTimeSeconds": [
+    {
+      "value": 1200
+    }
+  ],
+  "reloading": [
+    {
+      "value": true
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "882070"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "818300"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "805070"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "120070"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "201370"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "890270"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "550670"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "832500"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "601070"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "251000"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "604370"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "131070"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "307170"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "400070"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "834300"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "634670"
+      }
+    },
+    {
+      "value": false,
+      "validity": {
+        "office": "900070"
+      }
+    }
+  ],
+  "reloadingDurationSeconds": [
+    {
+      "value": 1200
+    },
+    {
+      "value": 900,
+      "validity": {
+        "office": "413370"
+      }
+    },
+    {
+      "value": 1500,
+      "validity": {
+        "office": "602370"
+      }
+    },
+    {
+      "value": 60,
+      "validity": {
+        "office": "822270"
+      }
+    },
+    {
+      "value": 900,
+      "validity": {
+        "office": "176270"
+      }
+    },
+    {
+      "value": 720,
+      "validity": {
+        "office": "163070"
+      }
+    },
+    {
+      "value": 900,
+      "validity": {
+        "office": "153270"
+      }
+    },
+    {
+      "value": 600,
+      "validity": {
+        "office": "119670"
+      }
+    }
+  ],
+  "softTimeWindowExtensionSeconds": [
+    {
+      "value": 900
+    }
+  ],
+  "speedFactor": [
+    {
+      "value": 0.85,
+      "validity": {
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.9,
+      "validity": {
+        "vendor": "PTV"
+      }
+    },
+    {
+      "value": 1,
+      "validity": {
+        "vendor": "HERE"
+      }
+    },
+    {
+      "value": 0.9,
+      "validity": {
+        "office": "119670",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.75,
+      "validity": {
+        "office": "613070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.9,
+      "validity": {
+        "office": "822270",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.8,
+      "validity": {
+        "office": "659170",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.55,
+      "validity": {
+        "office": "120070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.95,
+      "validity": {
+        "office": "837070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.95,
+      "validity": {
+        "office": "176270",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.8,
+      "validity": {
+        "office": "602370",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.8,
+      "validity": {
+        "office": "601070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.8,
+      "validity": {
+        "office": "604370",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.85,
+      "validity": {
+        "office": "413370",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.9,
+      "validity": {
+        "office": "832500",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.75,
+      "validity": {
+        "office": "852070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.8,
+      "validity": {
+        "office": "153270",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.8,
+      "validity": {
+        "office": "827470",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.65,
+      "validity": {
+        "office": "462070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.55,
+      "validity": {
+        "office": "400070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.55,
+      "validity": {
+        "office": "503370",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.75,
+      "validity": {
+        "office": "441070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.75,
+      "validity": {
+        "office": "805070",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.65,
+      "validity": {
+        "office": "550670",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.7,
+      "validity": {
+        "office": "364570",
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 0.95,
+      "validity": {
+        "office": "882070",
+        "vendor": "PTV"
+      }
+    },
+    {
+      "value": 0.75,
+      "validity": {
+        "office": "890270"
+      }
+    }
+  ],
+  "timeWindowBufferSeconds": [
+    {
+      "value": 900
+    }
+  ],
+  "nonMigrosDeliveryOrderPickupTimeFrom": [
+    {
+      "value": "16:15:00",
+      "validity": {
+        "office": "659170"
+      }
+    }
+  ],
+  "overtimeThresholdSeconds": [
+    {
+      "value": 7200,
+      "validity": {
+        "vendor": "GREENPLAN"
+      }
+    },
+    {
+      "value": 10800,
+      "validity": {
+        "vendor": "PTV"
+      }
+    }
+  ],
+  "costOvertime": [
+    {
+      "value": 100
+    },
+    {
+      "value": 56,
+      "validity": {
+        "vendor": "PTV"
+      }
+    }
+  ],
+  "overdistanceThresholdMeters": [
+    {
+      "value": 8000,
+      "validity": {
+        "vendor": "PTV"
+      }
+    }
+  ],
+  "costOverdistance": [
+    {
+      "value": 10,
+      "validity": {
+        "vendor": "PTV"
+      }
+    }
+  ],
+  "tieThresholdMinimizeCost": [
+    {
+      "value": 0.1,
+      "validity": {
+        "vendor": "HERE"
+      }
+    }
+  ],
+  "toleranceOverlap": [
+    {
+      "value": 0.02,
+      "validity": {
+        "vendor": "HERE"
+      }
+    }
+  ],
+  "improvementThresholdOverlap": [
+    {
+      "value": 0.05,
+      "validity": {
+        "vendor": "HERE"
+      }
+    }
+  ],
+  "costPerWaitingTime": [
+    {
+      "value": 0.1,
+      "validity": {
+        "vendor": "HERE"
+      }
+    }
+  ],
+  "waitingTimeLimit": [
+    {
+      "value": 0,
+      "validity": {
+        "vendor": "HERE"
+      }
+    }
+  ],
+  "costWaitingTimeFixed": [
+    {
+      "value": 0,
+      "validity": {
+        "vendor": "HERE"
+      }
+    }
+  ],
+  "costWaitingTimeStep": [
+    {
+      "value": 0.5,
+      "validity": {
+        "vendor": "HERE"
+      }
+    }
+  ],
+  "waitingTimeStepSize": [
+    {
+      "value": 1,
+      "validity": {
+        "vendor": "HERE"
+      }
+    }
+  ],
+  "softShiftTimeExtensionSeconds": [
+    {
+      "value": 0
+    }
+  ],
+  "costShiftTimeExtension": [
+    {
+      "value": 0
+    }
+  ]
+}
